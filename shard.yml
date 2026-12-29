@@ -1,0 +1,10 @@
+name: ara5988
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Know-How Guide — Guide to traditional medicinal plants with caution (ARA 5988, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5988:
+    main: src/main.cr
